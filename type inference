@@ -1,0 +1,74 @@
+#----------------------------------Type Inference----------------------------------
+
+print("\n----------------------------------Question Number 1----------------------------------\n")
+#Create an array from [10, 20, 30, 40] without specifying dtype. Display the array and inferred dtype.
+import numpy as np
+arr1 = np.array([10, 20, 30, 40])
+print("Array =", arr1)
+print("Inferred dtype =", arr1.dtype)
+
+print("\n----------------------------------Question Number 2----------------------------------\n")
+#Create an array from [1.5, 2.5, 3.5, 4.5] without specifying dtype. Display the array and inferred dtype.
+import numpy as np
+arr2 = np.array([1.5, 2.5, 3.5, 4.5])
+print("Array =", arr2)
+print("Inferred dtype =", arr2.dtype)
+
+print("\n----------------------------------Question Number 3----------------------------------\n")
+#Create an array from [True, False, True, False] without specifying dtype. Display the array and inferred dtype.
+import numpy as np
+arr3 = np.array([True, False, True, False])
+print("Array =", arr3)
+print("Inferred dtype =", arr3.dtype)
+
+print("\n----------------------------------Question Number 4----------------------------------\n")
+#Create an integer array and verify its inferred dtype using .dtype.
+import numpy as np
+arr4 = np.array([5, 15, 25, 35, 45])
+print("Integer Array =", arr4)
+print("Inferred dtype =", arr4.dtype)
+
+print("\n----------------------------------Question Number 5----------------------------------\n")
+#Create a floating-point array and verify its inferred dtype using .dtype.
+arr5 = np.array([1.1, 2.2, 3.3, 4.4])
+print("Floating-point Array =", arr5)
+print("Inferred dtype =", arr5.dtype)
+
+print("\n----------------------------------Question Number 6----------------------------------\n")
+#Create a Boolean array and verify its inferred dtype using .dtype.
+arr6 = np.array([True, True, False, True])
+print("Boolean Array =", arr6)
+print("Inferred dtype =", arr6.dtype)
+
+print("\n----------------------------------Question Number 7----------------------------------\n")
+#Create three separate arrays from integer, decimal, and Boolean values. Display the dtype of each.
+arr7_int = np.array([1, 2, 3])
+arr7_dec = np.array([1.5, 2.5, 3.5])
+arr7_bool = np.array([True, False, True])
+
+print("Integer array dtype =", arr7_int.dtype)
+print("Decimal array dtype =", arr7_dec.dtype)
+print("Boolean array dtype =", arr7_bool.dtype)
+
+print("\n----------------------------------Question Number 8----------------------------------\n")
+#Create an array from [100, 200, 300, 400, 500] without specifying dtype. Display its dtype.
+arr8 = np.array([100, 200, 300, 400, 500])
+print("Array =", arr8)
+print("Inferred dtype =", arr8.dtype)
+
+print("\n----------------------------------Question Number 9----------------------------------\n")
+#Create an array from [2.25, 4.5, 6.75, 9.0] without specifying dtype. Display its dtype.
+arr9 = np.array([2.25, 4.5, 6.75, 9.0])
+print("Array =", arr9)
+print("Inferred dtype =", arr9.dtype)
+
+print("\n----------------------------------Question Number 10----------------------------------\n")
+#Create three arrays without specifying dtype: one using integers, one using decimal values, and one using Boolean values. Compare their inferred dtypes.
+int_arr = np.array([10, 20, 30])
+float_arr = np.array([10.5, 20.5, 30.5])
+bool_arr = np.array([True, False, False])
+
+print("Integer Array =", int_arr, "| Inferred dtype =", int_arr.dtype)
+print("Decimal Array =", float_arr, "| Inferred dtype =", float_arr.dtype)
+print("Boolean Array =", bool_arr, "| Inferred dtype =", bool_arr.dtype)
+print("Comparison: Integers infer to int64, decimals infer to float64, and Booleans infer to bool.")
